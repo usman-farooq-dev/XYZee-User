@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/status_bar_gray"
+    tools:context=".activities.RatingActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/appBar2"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_50sdp"
+        android:paddingHorizontal="@dimen/_15sdp"
+        android:elevation="@dimen/_5sdp"
+        android:background="@drawable/rounded_bottom_only"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/helvetica_neue_medium"
+            android:gravity="center"
+            android:text="We Value Your Feedback"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_14sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/backIV"
+            android:layout_width="@dimen/_17sdp"
+            android:layout_height="@dimen/_17sdp"
+            android:src="@drawable/ic_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/helvetica_neue_regular"
+            android:gravity="center"
+            android:text="Share your experience"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_16sdp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/helvetica_neue_light"
+            android:gravity="center"
+            android:text="How Would You Rate Your Experience Today?"
+            android:textColor="@color/hint_color"
+            android:textSize="@dimen/_11sdp"
+            android:layout_marginBottom="@dimen/_15sdp"/>
+
+        <com.willy.ratingbar.ScaleRatingBar
+            android:id="@+id/simpleRatingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srb_numStars="5"
+            app:srb_minimumStars="1"
+            app:srb_rating="2"
+            app:srb_starWidth="@dimen/_20sdp"
+            app:srb_starHeight="@dimen/_20sdp"
+            app:srb_starPadding="@dimen/_5sdp"
+            app:srb_stepSize="0.5"
+            app:srb_isIndicator="false"
+            app:srb_clickable="true"
+            app:srb_scrollable="true"
+            app:srb_clearRatingEnabled="true"
+            app:srb_drawableEmpty="@drawable/ic_star_white"
+            app:srb_drawableFilled="@drawable/ic_star_yellow"
+            android:layout_marginBottom="@dimen/_10sdp">
+        </com.willy.ratingbar.ScaleRatingBar>
+
+        <EditText
+            android:id="@+id/messageET"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_100sdp"
+            android:background="@drawable/rounded_edittext"
+            android:fontFamily="@font/helvetica_neue_regular"
+            android:hint="Please share any comments or suggestions to help us improve your next visit."
+            android:imeOptions="actionDone"
+            android:inputType="text"
+            android:gravity="start"
+            android:paddingHorizontal="@dimen/_10sdp"
+            android:paddingVertical="@dimen/_10sdp"
+            android:textColorHint="@color/hint_color"
+            android:textSize="@dimen/_11sdp"
+            android:layout_marginBottom="@dimen/_20sdp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/reviewBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/gradient_2"
+            android:lineSpacingExtra="@dimen/_5sdp"
+            android:text="SEND REVIEW"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_13sdp"
+            android:paddingVertical="@dimen/_10sdp"
+            android:fontFamily="@font/helvetica_neue_regular"
+            app:cornerRadius="@dimen/_12sdp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="@dimen/_8sdp"
+    android:layout_marginBottom="@dimen/_6sdp"
+    android:layout_marginHorizontal="@dimen/_15sdp">
+
+    <com.willy.ratingbar.ScaleRatingBar
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/simpleRatingBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srb_numStars="5"
+        app:srb_minimumStars="1"
+        app:srb_rating="2"
+        app:srb_starWidth="@dimen/_10sdp"
+        app:srb_starHeight="@dimen/_10sdp"
+        app:srb_starPadding="@dimen/_2sdp"
+        app:srb_stepSize="0.5"
+        app:srb_isIndicator="true"
+        app:srb_clickable="true"
+        app:srb_scrollable="true"
+        app:srb_clearRatingEnabled="true"
+        app:srb_drawableEmpty="@drawable/ic_star_yellow"
+        app:srb_drawableFilled="@drawable/ic_star_yellow"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/helvetica_neue_light"
+        android:text="He always gives me a perfect haircut and beard trim. Great attention to detail and awesome service every time. Highly recommend!"
+        android:textColor="@color/hint_color"
+        android:textStyle="italic"
+        android:layout_marginTop="@dimen/_1sdp"
+        android:lineSpacingExtra="@dimen/_2sdp"
+        android:textSize="@dimen/_8sdp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/helvetica_neue_medium"
+        android:text="Jason Rao"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_2sdp"/>
+
+</LinearLayout>

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">XYZee User</string>
+    <string name="by_continuing_you_agree_to_our_terms_of_service_privacy_policy_content_policy">By continuing, you agree to our <u>Terms of Service</u> - <u>Privacy Policy</u> - <u>Content Policy</u></string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

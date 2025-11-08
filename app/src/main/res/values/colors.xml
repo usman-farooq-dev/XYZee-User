@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="gradient_1">#586673</color>
+    <color name="gradient_2">#283540</color>
+    <color name="button_color_1">#949BA6</color>
+    <color name="button_color_2">#BABCBF</color>
+    <color name="status_bar_gray">#F2F2F2</color>
+    <color name="edittext_bg">#42FFFFFF</color>
+    <color name="hint_color">#A4A4A4</color>
+    <color name="green">#4CAF50</color>
+    <color name="gray_100">#575757</color>
+
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/linear_gradient"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/loginBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/button_color_2"
+        android:layout_marginBottom="@dimen/_5sdp"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:lineSpacingExtra="@dimen/_5sdp"
+        android:text="LOGIN"
+        android:textSize="@dimen/_11sdp"
+        android:textColor="@color/white"
+        android:paddingVertical="@dimen/_12sdp"
+        android:fontFamily="@font/helvetica_neue_regular"
+        app:cornerRadius="@dimen/_12sdp"
+        app:layout_constraintBottom_toTopOf="@+id/createNewAccBtn" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/createNewAccBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/button_color_1"
+        android:layout_marginBottom="@dimen/_15sdp"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:lineSpacingExtra="@dimen/_5sdp"
+        android:text="CREATE NEW ACCOUNT"
+        android:textColor="@color/white"
+        android:paddingVertical="@dimen/_12sdp"
+        android:textSize="@dimen/_11sdp"
+        android:fontFamily="@font/helvetica_neue_regular"
+        app:cornerRadius="@dimen/_12sdp"
+        app:layout_constraintBottom_toTopOf="@+id/textView" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_25sdp"
+        android:layout_marginBottom="@dimen/_15sdp"
+        android:fontFamily="@font/helvetica_neue_light"
+        android:gravity="center"
+        android:textSize="@dimen/_10sdp"
+        android:lineSpacingExtra="@dimen/_5sdp"
+        android:text="@string/by_continuing_you_agree_to_our_terms_of_service_privacy_policy_content_policy"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

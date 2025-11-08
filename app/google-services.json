@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "840781483600",
+    "project_id": "xyzee-406b9",
+    "storage_bucket": "xyzee-406b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840781483600:android:d1c4d8118a8538b17acb55",
+        "android_client_info": {
+          "package_name": "com.xyzee.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEsSLiqF4wRJdEPVqsY6jVptyDaZR_U0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
